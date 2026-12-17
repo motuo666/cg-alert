@@ -1,3 +1,1 @@
 url,change,date,severity,id,impact,tier,title,fingerprint,vendor,captured_at
-https://gitlab.com/dpa,gitlab.com dpa updated,2026-11-09,high,gitlab-com-dpa-updated-20261109,High-impact legal/security change (auto-detected),business,gitlab.com dpa updated,6f80828672a4e7bbebf2d1395f39fb700f7e14437249e7914cc802dd48bfd616,gitlab.com,2026-11-09
-https://sentry.io/dpa,sentry.io dpa updated,2026-11-09,high,sentry-io-dpa-updated-20261109,High-impact legal/security change (auto-detected),business,sentry.io dpa updated,8e87e9848289d69d11b48a781105eb2cc5ad58399acdf778050a1d23be7a6d05,sentry.io,2026-11-09
