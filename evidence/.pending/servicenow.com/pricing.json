@@ -4,9 +4,9 @@
   "page": "/pricing",
   "key": "pricing",
   "old_hash": "",
-  "new_hash": "bf387d301d8cd78006ad0fc130f0330b559ea656860eadcd7734e5b072b53668",
-  "first_seen_at": "2026-11-09T07:57:27.738Z",
+  "new_hash": "82d8427ef4783d0fc07b3c5ed89197b1358f99eab1f19d4730efd535b8f6869d",
+  "first_seen_at": "2026-12-25T07:40:39.478Z",
   "confirmed_at": null,
   "status_code": 403,
-  "snippet": "Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;www&#46;servicenow&#46;com&#47;pricing\" on this server. Reference&#32;&#35;18&#46;c40e2017&#46;1794211046&#46;6ef5de30 https&#58;&#47;&#47;errors&#46;edgesu"
+  "snippet": "Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;www&#46;servicenow&#46;com&#47;pricing\" on this server. Reference&#32;&#35;18&#46;3df10f17&#46;1798184438&#46;10e8e32b https&#58;&#47;&#47;errors&#46;edgesu"
 }

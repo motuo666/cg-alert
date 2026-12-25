@@ -4,9 +4,9 @@
   "page": "/terms-of-service",
   "key": "terms-of-service",
   "old_hash": "",
-  "new_hash": "047cf1542277ba72d753197661d9f7f4c285dacc0d9c4ce053eb837835480c6d",
-  "first_seen_at": "2026-11-09T07:57:29.671Z",
+  "new_hash": "be606cefb3422a8051fc53f5ad4f2268fa0a8e0d26a8e65940db90c47eb2de31",
+  "first_seen_at": "2026-12-25T07:40:41.501Z",
   "confirmed_at": null,
   "status_code": 403,
-  "snippet": "Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;www&#46;servicenow&#46;com&#47;terms&#45;of&#45;service\" on this server. Reference&#32;&#35;18&#46;cc0e2017&#46;1794211048&#46;7d48606d https&#58;&#47;&#47;"
+  "snippet": "Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;www&#46;servicenow&#46;com&#47;terms&#45;of&#45;service\" on this server. Reference&#32;&#35;18&#46;3df10f17&#46;1798184440&#46;10e8e6eb https&#58;&#47;&#47;"
 }
