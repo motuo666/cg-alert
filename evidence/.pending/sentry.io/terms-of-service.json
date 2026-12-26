@@ -4,9 +4,9 @@
   "page": "/terms-of-service",
   "key": "terms-of-service",
   "old_hash": "",
-  "new_hash": "cd25f33bb36f2c0820c5474fb6c41e99e7dcbcb074e0bc36d6ca72c24dd7b800",
-  "first_seen_at": "2026-12-25T07:40:35.512Z",
+  "new_hash": "a41d8f4e376b4745547850ec234836e2666f4848e15f9deca7231db5eec5f5e7",
+  "first_seen_at": "2026-12-26T07:15:28.478Z",
   "confirmed_at": null,
   "status_code": 200,
-  "snippet": "Sentry Loading a $#!% -ton of JavaScript&hellip; You may need to disable adblocking extensions to load Sentry."
+  "snippet": "Sentry Escaping node_modules gravity well&hellip; You may need to disable adblocking extensions to load Sentry."
 }
