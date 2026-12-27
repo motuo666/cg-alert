@@ -4,9 +4,9 @@
   "page": "/terms",
   "key": "terms",
   "old_hash": "",
-  "new_hash": "ce278b4362c26853c69e48d2565382970fc0bd042083759d7a8042268cbf2a12",
-  "first_seen_at": "2026-12-26T07:15:32.866Z",
+  "new_hash": "a72bb39e91256acc2a6268f04d2c744d7f26f3eb0970b42f35231af89df548fa",
+  "first_seen_at": "2026-12-27T07:08:44.536Z",
   "confirmed_at": null,
   "status_code": 403,
-  "snippet": "Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;www&#46;servicenow&#46;com&#47;terms\" on this server. Reference&#32;&#35;18&#46;ca0e2017&#46;1798269331&#46;30a52b73 https&#58;&#47;&#47;errors&#46;edgesuit"
+  "snippet": "Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;www&#46;servicenow&#46;com&#47;terms\" on this server. Reference&#32;&#35;18&#46;9751c317&#46;1798355323&#46;cf0f213e https&#58;&#47;&#47;errors&#46;edgesuit"
 }

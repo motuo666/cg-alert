@@ -4,8 +4,8 @@
   "page": "/terms-of-service",
   "key": "terms-of-service",
   "old_hash": "",
-  "new_hash": "a41d8f4e376b4745547850ec234836e2666f4848e15f9deca7231db5eec5f5e7",
-  "first_seen_at": "2026-12-26T07:15:28.478Z",
+  "new_hash": "0089dc1f077bed15473139f3fba12bf0904c644cf239ff6fe3af64b1db77ac1e",
+  "first_seen_at": "2026-12-27T07:08:39.785Z",
   "confirmed_at": null,
   "status_code": 200,
   "snippet": "Sentry Escaping node_modules gravity well&hellip; You may need to disable adblocking extensions to load Sentry."
