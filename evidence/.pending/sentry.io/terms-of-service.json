@@ -4,9 +4,9 @@
   "page": "/terms-of-service",
   "key": "terms-of-service",
   "old_hash": "",
-  "new_hash": "0089dc1f077bed15473139f3fba12bf0904c644cf239ff6fe3af64b1db77ac1e",
-  "first_seen_at": "2026-12-27T07:08:39.785Z",
+  "new_hash": "45985a6c541690ab42bc6eec651c6981a3c49ef2781abc175a5d016f841b846c",
+  "first_seen_at": "2026-12-28T08:02:52.145Z",
   "confirmed_at": null,
   "status_code": 200,
-  "snippet": "Sentry Escaping node_modules gravity well&hellip; You may need to disable adblocking extensions to load Sentry."
+  "snippet": "Sentry Parallelizing webpack builders&hellip; You may need to disable adblocking extensions to load Sentry."
 }

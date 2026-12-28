@@ -4,9 +4,9 @@
   "page": "/dpa",
   "key": "dpa",
   "old_hash": "",
-  "new_hash": "cc1f2bf335db5e24eae9f6306805a800e95ee054bec699b1e50b2eb7dfd3624a",
-  "first_seen_at": "2026-12-27T07:08:42.271Z",
+  "new_hash": "64d93d5e8f628267a14c976d3caaf7db5a7830728940f30ec66ee022fc2dcf38",
+  "first_seen_at": "2026-12-28T08:02:54.533Z",
   "confirmed_at": null,
   "status_code": 200,
-  "snippet": "Sentry Escaping node_modules gravity well&hellip; You may need to disable adblocking extensions to load Sentry."
+  "snippet": "Sentry Installing left-pad &hellip; You may need to disable adblocking extensions to load Sentry."
 }

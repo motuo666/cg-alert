@@ -4,9 +4,9 @@
   "page": "/legal/terms",
   "key": "legal-terms",
   "old_hash": "",
-  "new_hash": "e7520cfd0c5dc5ee3d57fd50f0964283e69b42926be9198f5147476579c77e1c",
-  "first_seen_at": "2026-12-27T07:08:46.563Z",
+  "new_hash": "ef26e378f48a78134d30bf6f12b7dc4be46c376c1ca7cb79f5fb603907d1dd0c",
+  "first_seen_at": "2026-12-28T08:02:58.915Z",
   "confirmed_at": null,
   "status_code": 403,
-  "snippet": "Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;www&#46;servicenow&#46;com&#47;legal&#47;terms\" on this server. Reference&#32;&#35;18&#46;8f51c317&#46;1798355325&#46;7354edb9 https&#58;&#47;&#47;errors&#4"
+  "snippet": "Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;www&#46;servicenow&#46;com&#47;legal&#47;terms\" on this server. Reference&#32;&#35;18&#46;8f51c317&#46;1798444977&#46;87dc47d3 https&#58;&#47;&#47;errors&#4"
 }
