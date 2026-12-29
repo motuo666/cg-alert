@@ -4,9 +4,9 @@
   "page": "/terms-of-service",
   "key": "terms-of-service",
   "old_hash": "",
-  "new_hash": "45985a6c541690ab42bc6eec651c6981a3c49ef2781abc175a5d016f841b846c",
-  "first_seen_at": "2026-12-28T08:02:52.145Z",
+  "new_hash": "f37c09c02f6f379af338273f9e8d91781ce822af41959f4bb9ffc0a8cfadc8a6",
+  "first_seen_at": "2026-12-29T08:18:25.385Z",
   "confirmed_at": null,
   "status_code": 200,
-  "snippet": "Sentry Parallelizing webpack builders&hellip; You may need to disable adblocking extensions to load Sentry."
+  "snippet": "Sentry Deploying swarm of autonomous agents&hellip; You may need to disable adblocking extensions to load Sentry."
 }

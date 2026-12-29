@@ -4,9 +4,9 @@
   "page": "/dpa",
   "key": "dpa",
   "old_hash": "",
-  "new_hash": "a073dae8d532aa6601379c2e80ebadcf24e2c780836462d3cfa12b2d89edd1a2",
-  "first_seen_at": "2026-12-28T08:02:59.899Z",
+  "new_hash": "44d3117c32db2327f4e7bfa7ab7fe06bac00320b368ce7d94a1cb3fbc802fb8f",
+  "first_seen_at": "2026-12-29T08:18:33.033Z",
   "confirmed_at": null,
   "status_code": 403,
-  "snippet": "Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;www&#46;servicenow&#46;com&#47;dpa\" on this server. Reference&#32;&#35;18&#46;8f51c317&#46;1798444978&#46;87dc55b2 https&#58;&#47;&#47;errors&#46;edgesuite&"
+  "snippet": "Access Denied Access Denied You don't have permission to access \"http&#58;&#47;&#47;www&#46;servicenow&#46;com&#47;dpa\" on this server. Reference&#32;&#35;18&#46;c40e2017&#46;1798532312&#46;bb9f5ce0 https&#58;&#47;&#47;errors&#46;edgesuite&"
 }
